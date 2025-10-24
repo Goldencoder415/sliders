@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>My Web Page</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <h1>best pictures<h1>
+        <section>
+        <img class="mySlides" src="sonic games.png" alt="Rockstar Games Logo" height="180" width="160">
+        <img class="mySlides" src="minecraft image.png"  alt="Rockstar Games Logo" height="180" width="160">
+        <img class="mySlides" src="R.png" alt="Rockstar Games Logo" height="180" width="160">
+        <img class="mySlides" src="ChatGPT Image Aug 22, 2025, 05_47_58 PM.png" alt="Rockstar Games Logo" height="180" width="160">
+            <img class="mySlides" src="choco.avif" alt="Rockstar Games Logo" height="180"
+                width="160">
+                
+        </section>
+        <script>
+            var mineindex = 0;
+            caruosel();
+            function  caruosel() {
+                var i;
+                var x = document.getElementsByClassName("mySlides");
+                for (i=0;i<x.length;i++) {
+                    x[i].style.display = "none";  
+                }
+            
+            mineindex++;
+            if (mineindex > x.length); {mineindex = 1;}
+            x[mineindex-1].style.display = "block";
+            setTimeout(caruosel,3000); 
+            }
+        </script>
+    </body>
+</html>
